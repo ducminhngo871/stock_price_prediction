@@ -3,6 +3,8 @@
 A price-forecasting project combining a Kaggle historical dump with live
 yfinance data to get a long, clean, up-to-date daily OHLCV series.
 
+# Live web app: [https://lendingclub-fair-rates-xf37oc9po9tl399n2mnyah.streamlit.app/ (or run locally: streamlit run app/streamlit_app.py)](https://stockpriceprediction-ducngo.streamlit.app/)
+
 ## Data sources
 
 * **Kaggle: [`camnugent/sandp500`](https://www.kaggle.com/datasets/camnugent/sandp500)**
